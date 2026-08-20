@@ -1,0 +1,13 @@
+Parameter,Baseline,Optimized,Improvement
+PU_width_um,1.00,1.25,
+PD_width_um,1.50,1.25,
+AX_width_um,0.75,0.50,
+Hold_SNM_mV,559.34,581.01,3.87%
+Read_Max_Q_V,1.436370,1.136804,20.86%
+MC_Mean_SNM_mV,556.25,688.41,23.76%
+MC_StdDev_mV,16.62,16.06,3.37% lower
+MC_Min_SNM_mV,510.04,645.45,26.55% higher
+MC_Max_SNM_mV,601.42,729.97,21.38% higher
+Optimized_PVT_Min_SNM_mV,,519.43,
+Optimized_PVT_Max_SNM_mV,,637.35,
+Optimized_PVT_Avg_SNM_mV,,578.88,
